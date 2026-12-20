@@ -1,0 +1,28 @@
+aid: spork-run
+name: Spork
+description: 'Spork is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/spork-run/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-20'
+modified: '2026-12-20'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://spork.run/
+- type: Documentation
+  url: https://spork.run/docs/api
+x-submission-notes: Family Media LLC. APIs.json https://spork.run/apis.json ; OpenAPI 3.1 https://api.spork.run/openapi.json
+  ; remote MCP https://mcp.spork.run/mcp (Streamable HTTP + OAuth 2.1); llms.txt; Postman workspace postman.com/spork-run/spork
+x-submission-probe: 2026-12-20 apis.json 200, openapi 200, invented path 404
